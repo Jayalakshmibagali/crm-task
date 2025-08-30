@@ -1,0 +1,52 @@
+<!-- ===== Assigned Job Section ===== -->
+<div class="assign-job">
+  <div class="assign-job__title">
+    Assigned Job to William Sample
+  </div>
+
+  <div class="assign-job__actions">
+    <button class="assign-job__btn assign-job__btn--active">Assign To Job</button>
+    <button class="assign-job__btn">View All Assigned Jobs</button>
+  </div>
+</div>
+
+<!-- ===== Job Cards ===== -->
+<div class="job-card-container">
+    @for(job of jobs;track $index){
+
+  <div class="job-card" >
+    <!-- Left: Avatar + Title -->
+    <div class="job-card__info">
+      <div class="job-card__avatar">
+        {{ job.title.charAt(0) }}
+      </div>
+      <div class="job-card__details">
+        <div class="job-card__title">{{ job.title }}</div>
+        <div class="job-card__subtitle">{{ job.subtitle }}</div>
+      </div>
+    </div>
+
+    <!-- Middle: Meta Info -->
+    <div class="job-card__meta">
+      <div class="job-card__meta-item">
+        <i class="bx bx-user"></i>
+        {{ job.user }}
+      </div>
+      <div class="job-card__meta-item">
+        <i class="bx bx-time"></i>
+        {{ job.date }}
+      </div>
+    </div>
+
+    <!-- Right: Actions -->
+    <div class="job-card__actions">
+      <span class="job-card__status">{{ job.status }}</span>
+      <button class="job-card__btn">View Files</button>
+      <label class="job-card__toggle">
+        <input type="checkbox" [checked]="job.status === 'Assigned'" />
+        <span class="job-card__slider"></span>
+      </label>
+    </div>
+  </div>
+}
+</div>

@@ -1,0 +1,129 @@
+/* Base container */
+.activity {
+  font-family: Arial, sans-serif;
+  padding: 1rem;
+  background: #fff;
+  color: #333;
+}
+
+/* Top icons */
+.activity__icons {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.activity__icon {
+  font-size: 1.3rem;
+  background:#e4f0ff;
+  padding: 0.7rem;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.2s;
+  color:#1f5fac;
+}
+.activity__icon:hover {
+  background: #e0ebff;
+}
+
+/* Tabs */
+.activity__tabs {
+  display: flex;
+  gap: 1.5rem;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 1rem;
+}
+.activity__tab {
+  background: none;
+  border: none;
+  padding: 0.5rem 0;
+  font-size: 0.95rem;
+  cursor: pointer;
+  color: #555;
+  position: relative;
+}
+.activity__tab--active {
+  color: #000;
+  font-weight: 600;
+}
+.activity__tab--active::after {
+  content: "";
+  display: block;
+  height: 2px;
+  background: #0066ff;
+  margin-top: 4px;
+  border-radius: 1px;
+}
+
+/* Card */
+.activity__card {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 1rem;
+ margin: 1rem 0rem;
+  background: #fafafa;
+}
+.activity__card-header {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.activity__badge {
+  font-size: 0.75rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+}
+.activity__badge--note {
+  background: #eaf3ff;
+  color: #0066ff;
+  display: flex
+;
+    align-items: center;
+    gap:4px;
+}
+
+.activity__badge--note i{
+  padding:0rem;
+ 
+}
+.activity__badge--todo {
+  background: #f2f2f2;
+  color: #555;
+}
+
+/* Text */
+.activity__text {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin-bottom: 0.7rem;
+  color: #444;
+}
+
+/* Link */
+.activity__link {
+  display: block;
+  margin-bottom: 0.7rem;
+  font-size: 0.85rem;
+  color: #0066ff;
+  text-decoration: none;
+}
+.activity__link:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.activity__footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #777;
+}
+.activity__author i,
+.activity__time i {
+  margin-right: 0.3rem;
+}
+.test{
+    margin-top:1rem;
+}
+::ng-deep .mat-mdc-tab-header{
+    background:#e9e9e9;
+}

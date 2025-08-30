@@ -1,0 +1,122 @@
+<!-- ===== Profile Header ===== -->
+<header class="profile-header">
+    <!-- Breadcrumbs -->
+    <div class="profile-header__breadcrumbs">
+        <a class="profile-header__breadcrumb-link" href="#">Candidates</a>
+        <span class="profile-header__breadcrumb-separator">&gt;</span>
+        <span class="profile-header__breadcrumb-current">Robert Hardy ID - 231</span>
+    </div>
+
+    <!-- Header Actions -->
+    <div class="profile-header__actions">
+        <button class="profile-header__btn">Request Profile Update</button>
+        <button class="profile-header__btn">Previous</button>
+        <button class="profile-header__btn">Next</button>
+    </div>
+</header>
+
+@if(candidate ){
+<!-- ===== Profile Section ===== -->
+<div class="profile">
+    <!-- Avatar -->
+    <div class="profile__avatar">
+        <img src="/assets/user.png" alt="user" />
+    </div>
+
+    <!-- Profile Info -->
+    <div class="profile__info">
+        <h3 class="profile__name">
+          {{candidate.name}}
+            <span class="profile__social">
+                <a href="#"><img src="/assets/facebook.png" alt="facebook" /></a>
+                <a href="#"><img src="/assets/twitter.png" alt="twitter" /></a>
+                <a href="#"><img src="/assets/linkedin.png" alt="linkedin" /></a>
+                <a href="#"><img src="/assets/git.png" alt="git" /></a>
+                <a href="#"><img src="/assets/t.png" alt="t" /></a>
+            </span>
+        </h3>
+        <p class="profile__details">
+           {{candidate.designation}}
+            <span class="profile__details-separator">|</span>
+          {{candidate.country}}
+            <span class="profile__details-separator">|</span>
+          {{candidate.city}}
+        </p>
+    </div>
+
+    <!-- Profile Actions -->
+    <div class="profile__actions">
+        <button class="profile__contact-btn">Contact Linked</button>
+        <div class="profile__action-icons">
+            <i class="bx bx-star"></i>
+            <i class="bx bx-pencil" (click)="openCandidateDialog()"></i>
+            <i class="bx bx-menu-alt-right"></i>
+        </div>
+    </div>
+</div>
+
+<!-- ===== Profile Contact Section ===== -->
+@for(profile of candidateProfile;track $index){
+<div class="profile-contact">
+    <div class="profile-contact__info">
+        <div class="profile-contact__email">
+            <i class="bx bx-envelope"></i>
+            <div>{{ profile.email }}</div>
+        </div>
+        <div class="profile-contact__phone">
+            <i class="bx bx-phone"></i>
+            <div>{{ profile.phone }}</div>
+        </div>
+    </div>
+
+    <div class="profile-contact__extra">
+        <div class="profile-contact__info">
+            <div class="profile-contact__email">
+                <i class="bx bx-user"></i>
+                <div>{{ profile.name }}</div>
+            </div>
+            <div class="profile-contact__phone">
+                <i class="bx bx-time"></i>
+                <div>{{ profile.date | date:'mediumDate' }}</div>
+            </div>
+        </div>
+    </div>
+</div>
+}
+
+<!-- ===== Profile Skills Section ===== -->
+<div class="profile-skills">
+    <div class="profile-skills__column profile-skills__leftside">
+        @for(item of profileDataLeft;track $index){
+        <div class="profile-skills__item">
+            <div class="profile-skills__heading">{{ item.heading }}</div>
+            <div class="profile-skills__name">{{ item.name }}</div>
+        </div>
+        }
+
+    </div>
+
+    <div class="profile-skills__column profile-skills__rightside">
+        @for(item of profileDataRight;track $index){
+        <div class="profile-skills__item">
+            <div class="profile-skills__heading">{{ item.heading }}</div>
+            <div class="profile-skills__name">{{ item.name }}</div>
+        </div>
+        }
+
+    </div>
+</div>
+}
+
+<!-- ===== Tabs Section ===== -->
+<mat-tab-group [selectedIndex]="1">
+    <mat-tab label="All Details"> All Details </mat-tab>
+    <mat-tab label="Assigned Jobs">
+        <app-assigned-jobs></app-assigned-jobs>
+    </mat-tab>
+    <mat-tab label="Related Emails"> Related Emails </mat-tab>
+    <mat-tab label="Candidate Questions"> Candidate Questions </mat-tab>
+    <mat-tab label="Hotlists"> Hotlists </mat-tab>
+    <mat-tab label="Related Deals"> Related Deals </mat-tab>
+    <mat-tab label="Contact(s) Pitched"> Contact(s) Pitched </mat-tab>
+</mat-tab-group>

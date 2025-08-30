@@ -1,0 +1,100 @@
+<!-- Include Boxicons -->
+<link
+  href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+  rel="stylesheet"
+/>
+
+<div class="activity">
+  <!-- ===== Top Action Icons ===== -->
+  <div class="activity__icons">
+    <i class="bx bx-message-rounded activity__icon"></i>
+    <i class="bx bx-phone-call activity__icon"></i>
+    <i class="bx bx-check-circle activity__icon"></i>
+    <i class="bx bx-calendar activity__icon"></i>
+  </div>
+
+  <!-- ===== Tabs ===== -->
+  <mat-tab-group>
+    <mat-tab label="All">
+      <!-- ===== Activity Card ===== -->
+      @for(item of activityCard;track $index){
+
+      <div class="activity__card">
+        <div class="activity__card-header">
+          <span class="activity__badge activity__badge--note">
+            <i class="bx bx-message-rounded activity__icon"></i
+            >{{ item.note }}</span
+          >
+          <span class="activity__badge activity__badge--todo">{{
+            item.todo
+          }}</span>
+        </div>
+
+        <p class="activity__text">
+          {{ item.text }}
+        </p>
+
+        <a href="#" class="activity__link">{{ item.link }}</a>
+
+        <div class="activity__footer">
+          <span class="activity__author"
+            ><i class="bx bx-user"></i> {{ item.name }}</span
+          >
+          <span class="activity__time"
+            ><i class="bx bx-time"></i> {{ item.time }}</span
+          >
+        </div>
+      </div>
+      }
+    </mat-tab>
+
+    <mat-tab label="Notes & calls">
+     <div class="test">
+         Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+      Lorem Ipsum has been the industry's standard dummy text ever since the
+      1500s, when an unknown printer took a galley of type and scrambled it to
+      make a type specimen book. It has survived not only five centuries, but
+      also the leap into electronic typesetting, remaining essentially
+      unchanged. It was popularised in the 1960s with the release of Letraset
+      sheets containing Lorem Ipsum passages, and more recently with desktop
+      publishing software like Aldus PageMaker including versions of Lorem Ipsum
+     </div>
+    </mat-tab>
+    <mat-tab label="Tasks">
+      <div class="test">
+         Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+      Lorem Ipsum has been the industry's standard dummy text ever since the
+      1500s, when an unknown printer took a galley of type and scrambled it to
+      make a type specimen book. It has survived not only five centuries, but
+      also the leap into electronic typesetting, remaining essentially
+      unchanged. It was popularised in the 1960s with the release of Letraset
+      sheets containing Lorem Ipsum passages, and more recently with desktop
+      publishing software like Aldus PageMaker including versions of Lorem Ipsum
+     </div></mat-tab
+    >
+    <mat-tab label="Meetings">
+       <div class="test">
+         Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+      Lorem Ipsum has been the industry's standard dummy text ever since the
+      1500s, when an unknown printer took a galley of type and scrambled it to
+      make a type specimen book. It has survived not only five centuries, but
+      also the leap into electronic typesetting, remaining essentially
+      unchanged. It was popularised in the 1960s with the release of Letraset
+      sheets containing Lorem Ipsum passages, and more recently with desktop
+      publishing software like Aldus PageMaker including versions of Lorem Ipsum
+     </div></mat-tab
+    >
+    <mat-tab label="Files">
+      <div class="test">
+         Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+      Lorem Ipsum has been the industry's standard dummy text ever since the
+      1500s, when an unknown printer took a galley of type and scrambled it to
+      make a type specimen book. It has survived not only five centuries, but
+      also the leap into electronic typesetting, remaining essentially
+      unchanged. It was popularised in the 1960s with the release of Letraset
+      sheets containing Lorem Ipsum passages, and more recently with desktop
+      publishing software like Aldus PageMaker including versions of Lorem Ipsum
+     </div></mat-tab
+    >
+  </mat-tab-group>
+</div>

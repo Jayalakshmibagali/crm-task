@@ -1,0 +1,27 @@
+<!-- Mobile menu button -->
+<button class="sidebar__menu-btn" (click)="toggleSidebar()">
+  <i class="bx bx-menu"></i>
+</button>
+
+<!-- Sidebar -->
+<nav class="sidebar" [class.sidebar--open]="isOpen">
+  <ul class="sidebar__list">
+    <li class="sidebar__item sidebar__item--logo">
+      <i class="bx bx-grid-alt"></i>
+    </li>
+    <li class="sidebar__item sidebar__item--active">
+      <i class="bx bx-user"></i>
+    </li>
+    <li class="sidebar__item"><i class="bx bx-buildings"></i></li>
+    <li class="sidebar__item"><i class="bx bx-id-card"></i></li>
+    <li class="sidebar__item"><i class="bx bx-briefcase"></i></li>
+    <li class="sidebar__item"><i class="bx bx-envelope"></i></li>
+    <li class="sidebar__item"><i class="bx bx-calendar"></i></li>
+    <li class="sidebar__item sidebar__item--divider"></li>
+    <li class="sidebar__item"><i class="bx bx-dollar"></i></li>
+    <li class="sidebar__item"><i class="bx bx-pie-chart-alt-2"></i></li>
+    <li class="sidebar__item"><i class="bx bx-credit-card"></i></li>
+    <li class="sidebar__item"><i class="bx bx-cog"></i></li>
+    <li class="sidebar__item sidebar__item--more"><i class="bx bx-dots-horizontal-rounded"></i></li>
+  </ul>
+</nav>

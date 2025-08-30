@@ -1,0 +1,190 @@
+/* Header Wrapper */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+  background: #fff;
+  padding: 0 20px;
+  border-bottom: 1px solid #e0e0e0;
+  font-family: Arial, sans-serif;
+}
+
+/* Left Section */
+.header__left {
+  display: flex;
+  align-items: center;
+}
+
+.header__search {
+  display: flex;
+  align-items: center;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding:  10px;
+  width: 240px;
+  transition: width 0.3s;
+}
+
+.header__icon {
+  font-size: 18px;
+  color: #666;
+  margin-right: 8px;
+}
+
+.header__input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Center Section */
+.header__center {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.header__center a img{
+  width:2rem;
+}
+.header__logo-icon {
+  font-size: 22px;
+  color: #1170ca;
+}
+
+.header__logo-text {
+  font-weight: 600;
+  color: #333;
+  font-size: 18px;
+}
+
+/* Right Section */
+.header__right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Buttons */
+.header__btn {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  background: #fff;
+  color: #444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.2s;
+}
+
+.header__btn:hover {
+  background: #f1f1f1;
+}
+
+.header__btn--primary {
+  background: #1170ca;
+  color: #fff;
+  border: none;
+}
+
+.header__btn--primary:hover {
+  background: #0d5ba7;
+}
+
+/* Divider */
+.header__divider {
+  width: 1px;
+  height: 24px;
+  background: #ddd;
+  margin: 0 4px;
+}
+
+/* Profile */
+.header__profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header__avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.header__profile-text {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+  color: #333;
+  line-height: 1.2;
+}
+
+.header__profile-name {
+  font-weight: 500;
+}
+
+.header__profile-company {
+  color: #666;
+  font-size: 11px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .header__search {
+    width: 180px;
+  }
+  .header__logo-text,
+  .header__profile-text {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 10px;
+  }
+
+  .header__left, .header__right {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+  }
+
+  .header__search {
+    width: 330px;
+    margin-left: auto;
+  }
+
+  .header__center {
+    display: none;
+  }
+
+  .header__right {
+    justify-content: flex-end;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header__btn {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+
+  .header__divider {
+    display: none;
+  }
+}

@@ -1,0 +1,21 @@
+<div class="layout">
+  <!-- Sidebar -->
+  <app-sidenav class="layout__sidebar"></app-sidenav>
+
+  <!-- Main Content -->
+  <div class="layout__main">
+    <app-header class="layout__header"></app-header>
+
+    <div class="layout__content">
+      <div class="layout__left">
+        <app-left-side-block></app-left-side-block>
+      </div>
+      <div class="layout__right">
+        <app-right-side-block></app-right-side-block>
+      </div>
+
+      <!-- Routed pages -->
+      <router-outlet></router-outlet>
+    </div>
+  </div>
+</div>
